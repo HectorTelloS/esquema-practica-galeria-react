@@ -1,0 +1,11 @@
+.grid {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+}
+
+.grid>* {
+  border: 1px solid black;
+}
